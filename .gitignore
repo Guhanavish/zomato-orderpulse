@@ -1,0 +1,33 @@
+# Environments
+venv/
+.venv/
+env/
+
+# Python cache & QA
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw/processed datasets & binary artifacts
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.json
+artifacts/models/*
+!artifacts/models/.gitkeep
+artifacts/index/*
+!artifacts/index/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/
