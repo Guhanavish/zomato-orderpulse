@@ -26,8 +26,15 @@ data/processed/*.csv
 data/processed/*.json
 artifacts/models/*
 !artifacts/models/.gitkeep
+!artifacts/models/promoted.json
+!artifacts/models/v1/
+!artifacts/models/v1/*.json
 artifacts/index/*
 !artifacts/index/.gitkeep
+artifacts/runs/
+artifacts/audit_log.jsonl
+*.pt
+*.pkl
 
 # Notebooks
 .ipynb_checkpoints/

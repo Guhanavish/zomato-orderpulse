@@ -1,9 +1,30 @@
 PYTHON ?= python
 
-.PHONY: data test lint typecheck eda all
+.PHONY: data train index eval drift loadtest report serve test lint typecheck all
 
 data:
 	$(PYTHON) -m orderpulse.features.pipeline
+
+train:
+	$(PYTHON) -m orderpulse.models.train
+
+index:
+	$(PYTHON) -m orderpulse.rag.index
+
+eval:
+	$(PYTHON) -m orderpulse.evaluation.agent_eval
+
+drift:
+	$(PYTHON) -m orderpulse.evaluation.drift
+
+loadtest:
+	$(PYTHON) -m orderpulse.evaluation.load_test
+
+report:
+	$(PYTHON) -m orderpulse.evaluation.final_report
+
+serve:
+	$(PYTHON) -m uvicorn orderpulse.api.main:app --host 0.0.0.0 --port 8000
 
 test:
 	$(PYTHON) -m pytest -q --cov=orderpulse --cov-report=term-missing
@@ -15,17 +36,4 @@ lint:
 typecheck:
 	$(PYTHON) -m mypy --strict orderpulse/
 
-eda:
-	$(PYTHON) -m jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb
-
-# Week 2-4 targets wired incrementally
-train:
-	@echo "Scheduled for Day 2 (Week 2 PyTorch pipeline)"
-
-eval:
-	@echo "Scheduled for Day 3 (Week 3 RAG & Agent evaluation)"
-
-serve:
-	@echo "Scheduled for Day 4 (Week 4 FastAPI service)"
-
-all: data test lint typecheck
+all: data train index eval drift loadtest report test lint typecheck

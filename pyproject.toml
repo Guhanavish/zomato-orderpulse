@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zomato-orderpulse"
-version = "0.1.0"
+version = "1.0.0"
 description = "OrderPulse: Delivery Risk Intelligence & Autonomous Order-Resolution Agent"
 requires-python = ">=3.11"
 dependencies = [
