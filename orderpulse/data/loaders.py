@@ -386,7 +386,7 @@ def iter_ping_chunks(
 
     # Parquet chunked streaming via pyarrow if available, else slice fallback
     try:
-        import pyarrow.parquet as pq  # type: ignore[import-untyped]
+        import pyarrow.parquet as pq
 
         parquet_file = pq.ParquetFile(file_path)
         for batch in parquet_file.iter_batches(batch_size=chunk_size):
