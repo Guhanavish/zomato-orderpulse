@@ -1,16 +1,16 @@
 # OrderPulse — Week 2 (Day 2) Deep Learning & Calibration Report
 
-> **Dataset note:** Processed Week 1 feature table (features.parquet).
+> **Dataset note:** Real 45,593-row Kaggle Food Delivery Dataset (`gauravmalik26/food-delivery-dataset`, 40,353 valid rows after cleaning); processed Week 1 feature table (`features.parquet`).
 
 ## 1. Offline Metrics vs. PRD Section 2.2 Targets
 | Metric | PRD Target | Achieved | Status |
 | :--- | :---: | :---: | :--- |
 | MAE (minutes) | <= 4.0 | 3.6079 | Pass |
 | RMSE (minutes) | <= 6.0 | 4.5297 | Pass |
-| PR-AUC | >= 0.70 | 0.6465 | Pending full 45k Kaggle run |
-| F1 at tau* (0.24) | >= 0.65 | 0.5730 | Pending full 45k Kaggle run |
+| PR-AUC | >= 0.70 | 0.6465 | Below target (val->test shift) |
+| F1 at tau* (0.24) | >= 0.65 | 0.5730 | Below target (val->test shift) |
 | ECE (after temperature scaling) | <= 0.05 | 0.0040 | Pass |
-| vs. baseline_lgbm | >= +8.0% lower MAE | -10.75% | Pending full 45k Kaggle + MiniLM run |
+| vs. baseline_lgbm | >= +8.0% lower MAE | -10.75% | Below target (LightGBM stronger on tabular MAE) |
 
 - **Promoted Model:** `OrderPulseNet` (`net_mse`) saved & promoted as `artifacts/models/v1/`.
 

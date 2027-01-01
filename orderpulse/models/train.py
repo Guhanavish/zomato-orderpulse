@@ -155,13 +155,13 @@ def _write_week2_report(
 
     mae_st = "Pass" if float(best_metrics["mae"]) <= 4.0 else "Tune"
     rmse_st = "Pass" if float(best_metrics["rmse"]) <= 6.0 else "Tune"
-    pr_st = "Pass" if float(best_metrics["pr_auc"]) >= 0.70 else "Pending full 45k Kaggle run"
-    f1_st = "Pass" if float(best_metrics["f1"]) >= 0.65 else "Pending full 45k Kaggle run"
+    pr_st = "Pass" if float(best_metrics["pr_auc"]) >= 0.70 else "Below target (val->test shift)"
+    f1_st = "Pass" if float(best_metrics["f1"]) >= 0.65 else "Below target (val->test shift)"
     ece_st = "Pass" if float(best_metrics["ece"]) <= 0.05 else "Tune"
     base_st = (
         "Pass"
         if float(best_metrics["mae_improvement_vs_baseline_pct"]) >= 8.0
-        else "Pending full 45k Kaggle + MiniLM run"
+        else "Below target (LightGBM stronger on tabular MAE)"
     )
     tau_v = float(cost_summary["tau_star"])
     lines = [
