@@ -1,0 +1,8 @@
+{
+  "temperature": 1.249266,
+  "logit_offset": 2.995732,
+  "nll_before": 0.063616,
+  "nll_after": 0.024204,
+  "ece_before": 0.025757,
+  "ece_after": 0.004093
+}

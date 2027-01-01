@@ -1,0 +1,49 @@
+{
+  "alert_threshold": 0.2,
+  "train_vs_test": {
+    "distance_km": {
+      "psi": 0.0269,
+      "alert": false
+    },
+    "kitchen_load_30m": {
+      "psi": 0.0161,
+      "alert": false
+    },
+    "zone_order_density_60m": {
+      "psi": 0.7911,
+      "alert": true
+    },
+    "order_value_inr": {
+      "psi": 0.001,
+      "alert": false
+    },
+    "delay_min": {
+      "psi": 0.0125,
+      "alert": false
+    }
+  },
+  "non_festival_vs_festival": {
+    "distance_km": {
+      "psi": 0.6642,
+      "alert": true
+    },
+    "kitchen_load_30m": {
+      "psi": 0.0,
+      "alert": false
+    },
+    "zone_order_density_60m": {
+      "psi": 0.0248,
+      "alert": false
+    },
+    "order_value_inr": {
+      "psi": 0.0083,
+      "alert": false
+    },
+    "delay_min": {
+      "psi": 3.1813,
+      "alert": true
+    }
+  },
+  "any_test_alert": true,
+  "any_festival_alert": true
+}

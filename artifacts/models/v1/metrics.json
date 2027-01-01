@@ -1,0 +1,20 @@
+{
+  "mae": 3.6079,
+  "rmse": 4.5297,
+  "pr_auc": 0.6465,
+  "roc_auc": 0.9917,
+  "f1": 0.573,
+  "precision": 0.4732,
+  "recall": 0.726,
+  "ece": 0.004,
+  "selected_run": "net_mse",
+  "best_epoch": 13,
+  "tau_star": 0.24,
+  "best_baseline_name": "baseline_lgbm",
+  "best_baseline_mae": 3.2578,
+  "mae_improvement_vs_baseline_pct": -10.75,
+  "cost_baseline_per_1000": 1047.42,
+  "cost_optimal_per_1000": 674.07,
+  "savings_per_1000": 373.36,
+  "savings_pct": 35.65
+}

@@ -1,0 +1,36 @@
+{
+  "vocab_sizes": {
+    "restaurant_id": 364,
+    "zone_id": 16,
+    "rider_id": 1171,
+    "city": 2,
+    "city_type": 4,
+    "weather": 7,
+    "traffic_density": 5,
+    "vehicle_type": 4,
+    "cuisine_primary": 9,
+    "meal_slot": 6
+  },
+  "cat_cols": [
+    "restaurant_id",
+    "zone_id",
+    "rider_id",
+    "city",
+    "city_type",
+    "weather",
+    "traffic_density",
+    "vehicle_type",
+    "cuisine_primary",
+    "meal_slot"
+  ],
+  "dense_dim": 32,
+  "text_dim": 384,
+  "text_proj_dim": 32,
+  "hidden_dim_1": 256,
+  "hidden_dim_2": 128,
+  "dropout_1": 0.1,
+  "dropout_2": 0.05,
+  "use_text": true,
+  "use_embeddings": true,
+  "onehot_cap": 32
+}

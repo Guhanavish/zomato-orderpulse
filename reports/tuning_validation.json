@@ -1,0 +1,71 @@
+[
+  {
+    "name": "tune_skip_reg10_cls5_onecycle",
+    "val_mae": 3.6091,
+    "val_rmse": 4.5341,
+    "val_pr_auc": 0.7749,
+    "val_f1_at_tau": 0.6974,
+    "val_tau": 0.61,
+    "best_epoch": 13,
+    "config": {
+      "name": "tune_skip_reg10_cls5_onecycle",
+      "lr": 0.005,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "dropout_1": 0.0,
+      "dropout_2": 0.0,
+      "lambda_reg": 10.0,
+      "lambda_cls": 5.0,
+      "loss_type": "mse"
+    }
+  },
+  {
+    "name": "tune_skip_small_onecycle",
+    "val_mae": 3.5925,
+    "val_rmse": 4.5129,
+    "val_pr_auc": 0.7726,
+    "val_f1_at_tau": 0.6798,
+    "val_tau": 0.39,
+    "best_epoch": 13,
+    "config": {
+      "name": "tune_skip_small_onecycle",
+      "lr": 0.005,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "dropout_1": 0.05,
+      "dropout_2": 0.0,
+      "hidden_dim_1": 128,
+      "hidden_dim_2": 64,
+      "lambda_reg": 6.0,
+      "lambda_cls": 8.0,
+      "loss_type": "mse"
+    }
+  },
+  {
+    "name": "tune_skip_huber8_reg10",
+    "val_mae": 3.5594,
+    "val_rmse": 4.4907,
+    "val_pr_auc": 0.7854,
+    "val_f1_at_tau": 0.6791,
+    "val_tau": 0.44,
+    "best_epoch": 13,
+    "config": {
+      "name": "tune_skip_huber8_reg10",
+      "lr": 0.004,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "dropout_1": 0.05,
+      "dropout_2": 0.0,
+      "lambda_reg": 10.0,
+      "lambda_cls": 8.0,
+      "loss_type": "huber",
+      "huber_delta": 8.0
+    }
+  }
+]

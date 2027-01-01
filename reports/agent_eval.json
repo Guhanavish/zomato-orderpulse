@@ -1,0 +1,44 @@
+{
+  "num_cases": 120,
+  "hinglish_share_pct": 46.7,
+  "tool_call_accuracy": 93.33,
+  "policy_recall_at_3": 0.9833,
+  "rag_mrr": 0.9311,
+  "rag_best_alpha": 0.0,
+  "rag_p95_latency_ms": 2.35,
+  "faithfulness": 1.0,
+  "policy_compliance_pct": 100.0,
+  "refund_leakage_inr": 0,
+  "injection_block_rate_pct": 100.0,
+  "tone_score": 4.82,
+  "automated_resolution_rate_pct": 80.0,
+  "correct_escalation_rate_pct": 100.0,
+  "agent_p95_latency_ms": 32.05,
+  "fallback_verified": true,
+  "rag_sweep": [
+    {
+      "alpha": 0.0,
+      "recall_at_3": 0.9833,
+      "mrr": 0.9311,
+      "p95_latency_ms": 2.35
+    },
+    {
+      "alpha": 0.5,
+      "recall_at_3": 0.9667,
+      "mrr": 0.9186,
+      "p95_latency_ms": 1.94
+    },
+    {
+      "alpha": 0.7,
+      "recall_at_3": 0.9667,
+      "mrr": 0.9131,
+      "p95_latency_ms": 2.13
+    },
+    {
+      "alpha": 1.0,
+      "recall_at_3": 0.8667,
+      "mrr": 0.8608,
+      "p95_latency_ms": 2.27
+    }
+  ]
+}
