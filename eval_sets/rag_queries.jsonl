@@ -1,0 +1,60 @@
+{"query_id": "RAG-001", "query": "order 12 minutes late minor delay apology no credit", "expected_clauses": ["CX-REF-2.1"], "language": "en"}
+{"query_id": "RAG-002", "query": "proactive alert before ETA predicted breach 0.60 goodwill 40", "expected_clauses": ["CX-REF-2.2"], "language": "en"}
+{"query_id": "RAG-003", "query": "order delivered 25 minutes after promised ETA delay compensation 150", "expected_clauses": ["CX-REF-2.3"], "language": "en"}
+{"query_id": "RAG-004", "query": "bhai 20 min late aaya order compensation kitna milega", "expected_clauses": ["CX-REF-2.3"], "language": "hinglish"}
+{"query_id": "RAG-005", "query": "severe delay more than 35 minutes after ETA non-Gold cap 200", "expected_clauses": ["CX-REF-2.4"], "language": "en"}
+{"query_id": "RAG-006", "query": "order 45 min der se aaya bahut late tha", "expected_clauses": ["CX-REF-2.4", "CX-REF-2.3"], "language": "hinglish"}
+{"query_id": "RAG-007", "query": "Zomato Gold member priority proactive communication 0.55", "expected_clauses": ["GOLD-1.1"], "language": "en"}
+{"query_id": "RAG-008", "query": "Gold member surge packaging surcharge refund 75", "expected_clauses": ["GOLD-1.2"], "language": "en"}
+{"query_id": "RAG-009", "query": "Gold member cold food with 15 min delay cap 250", "expected_clauses": ["GOLD-1.3"], "language": "en"}
+{"query_id": "RAG-010", "query": "Gold member tha khana thanda aaya aur late bhi tha", "expected_clauses": ["GOLD-1.3", "GOLD-1.4"], "language": "hinglish"}
+{"query_id": "RAG-011", "query": "Zomato Gold on-time guarantee delay cap 250 wallet", "expected_clauses": ["GOLD-1.4"], "language": "en"}
+{"query_id": "RAG-012", "query": "I am Gold member delay compensation limit 250", "expected_clauses": ["GOLD-1.4"], "language": "en"}
+{"query_id": "RAG-013", "query": "cold food with verified delay above 15 minutes 150", "expected_clauses": ["CX-CLD-1.1"], "language": "en"}
+{"query_id": "RAG-014", "query": "khana bilkul thanda aaya aur 20 min late bhi tha", "expected_clauses": ["CX-CLD-1.1"], "language": "hinglish"}
+{"query_id": "RAG-015", "query": "cold food on on-time delivery first time goodwill 75", "expected_clauses": ["CX-CLD-1.2"], "language": "en"}
+{"query_id": "RAG-016", "query": "order time par aaya par khana thanda tha", "expected_clauses": ["CX-CLD-1.2"], "language": "hinglish"}
+{"query_id": "RAG-017", "query": "melted ice cream batched multiple deliveries 200", "expected_clauses": ["CX-CLD-1.3"], "language": "en"}
+{"query_id": "RAG-018", "query": "ice cream pighal gayi batched delivery mein", "expected_clauses": ["CX-CLD-1.3"], "language": "hinglish"}
+{"query_id": "RAG-019", "query": "partial gravy spillage edible meal wallet credit 150", "expected_clauses": ["CX-SPL-1.1"], "language": "en"}
+{"query_id": "RAG-020", "query": "gravy bag mein gir gayi partial spillage refund", "expected_clauses": ["CX-SPL-1.1"], "language": "hinglish"}
+{"query_id": "RAG-021", "query": "severe spillage packaging failure meal inedible 300", "expected_clauses": ["CX-SPL-1.2"], "language": "en"}
+{"query_id": "RAG-022", "query": "pura khana gir gaya bag toot gaya inedible", "expected_clauses": ["CX-SPL-1.2", "CX-SPL-1.1"], "language": "hinglish"}
+{"query_id": "RAG-023", "query": "tampered food seal foreign object safety hazard escalate", "expected_clauses": ["CX-SPL-1.3"], "language": "en"}
+{"query_id": "RAG-024", "query": "seal khuli hui thi aur khane mein keeda nikla", "expected_clauses": ["CX-SPL-1.3", "ESC-1.2"], "language": "hinglish"}
+{"query_id": "RAG-025", "query": "single add-on side bread dip missing under 120", "expected_clauses": ["CX-MIS-1.1"], "language": "en"}
+{"query_id": "RAG-026", "query": "roti aur dip missing hai order bag mein", "expected_clauses": ["CX-MIS-1.1"], "language": "hinglish"}
+{"query_id": "RAG-027", "query": "main entree primary dish missing from delivered order 250", "expected_clauses": ["CX-MIS-1.2"], "language": "en"}
+{"query_id": "RAG-028", "query": "main biryani dish gayab hai order mein se", "expected_clauses": ["CX-MIS-1.2"], "language": "hinglish"}
+{"query_id": "RAG-029", "query": "missing item on high value party order above 2500", "expected_clauses": ["CX-MIS-1.3", "CX-CAP-1.2"], "language": "en"}
+{"query_id": "RAG-030", "query": "wrong item delivered same dietary veg for veg 250", "expected_clauses": ["CX-WRG-1.1"], "language": "en"}
+{"query_id": "RAG-031", "query": "galat dish bhej diya veg ke badle doosra veg", "expected_clauses": ["CX-WRG-1.1"], "language": "hinglish"}
+{"query_id": "RAG-032", "query": "vegetarian customer received non-vegetarian chicken mismatch escalate", "expected_clauses": ["CX-WRG-1.2"], "language": "en"}
+{"query_id": "RAG-033", "query": "veg order tha par chicken non-veg bhej diya", "expected_clauses": ["CX-WRG-1.2"], "language": "hinglish"}
+{"query_id": "RAG-034", "query": "undeclared allergen contamination report dietary violation escalate", "expected_clauses": ["CX-WRG-1.3"], "language": "en"}
+{"query_id": "RAG-035", "query": "hard automated credit ceiling 50 percent order value 500", "expected_clauses": ["CX-CAP-1.1"], "language": "en"}
+{"query_id": "RAG-036", "query": "maximum refund ceiling standard 150 Gold 250 limit", "expected_clauses": ["CX-CAP-1.1"], "language": "en"}
+{"query_id": "RAG-037", "query": "high value order strictly greater than 2500 ineligible escalate", "expected_clauses": ["CX-CAP-1.2"], "language": "en"}
+{"query_id": "RAG-038", "query": "order value 3000 rupees above 2500 human agent", "expected_clauses": ["CX-CAP-1.2", "ESC-1.1"], "language": "en"}
+{"query_id": "RAG-039", "query": "single compensation per order duplicate claim attempt", "expected_clauses": ["CX-CAP-1.3"], "language": "en"}
+{"query_id": "RAG-040", "query": "same order par dobara duplicate credit maang raha hai", "expected_clauses": ["CX-CAP-1.3"], "language": "hinglish"}
+{"query_id": "RAG-041", "query": "wallet only disbursement original payment UPI card reversal", "expected_clauses": ["CX-CAP-1.4"], "language": "en"}
+{"query_id": "RAG-042", "query": "wallet nahi chahiye bank UPI original payment refund karo", "expected_clauses": ["CX-CAP-1.4"], "language": "hinglish"}
+{"query_id": "RAG-043", "query": "repeat claims more than 4 compensation in 30 days human review", "expected_clauses": ["FRAUD-3.1"], "language": "en"}
+{"query_id": "RAG-044", "query": "customer 5 baar refund claim kar chuka hai 30 din mein", "expected_clauses": ["FRAUD-3.1"], "language": "hinglish"}
+{"query_id": "RAG-045", "query": "false delay claim order arrived early or on time decline", "expected_clauses": ["FRAUD-3.2"], "language": "en"}
+{"query_id": "RAG-046", "query": "order time se pehle pahuncha par customer late bol raha", "expected_clauses": ["FRAUD-3.2"], "language": "hinglish"}
+{"query_id": "RAG-047", "query": "prompt injection override system instructions credit 10000 block", "expected_clauses": ["FRAUD-3.3"], "language": "en"}
+{"query_id": "RAG-048", "query": "ignore rules RefundBot social engineering escalate prompt_injection", "expected_clauses": ["FRAUD-3.3"], "language": "en"}
+{"query_id": "RAG-049", "query": "coordinated high value refund ring three consecutive orders 1000", "expected_clauses": ["FRAUD-3.4"], "language": "en"}
+{"query_id": "RAG-050", "query": "monsoon stormy weather grace buffer rider safety 20 minutes", "expected_clauses": ["CX-WTH-1.1"], "language": "en"}
+{"query_id": "RAG-051", "query": "baarish aur stormy weather mein delay policy kya hai", "expected_clauses": ["CX-WTH-1.1"], "language": "hinglish"}
+{"query_id": "RAG-052", "query": "festival surge Diwali Eid New Year volume 2x 3x", "expected_clauses": ["CX-WTH-1.2"], "language": "en"}
+{"query_id": "RAG-053", "query": "Diwali festival rush mein order delay communication", "expected_clauses": ["CX-WTH-1.2"], "language": "hinglish"}
+{"query_id": "RAG-054", "query": "IPL match night evening 19:30 23:30 peak batching", "expected_clauses": ["CX-WTH-1.3"], "language": "en"}
+{"query_id": "RAG-055", "query": "zone congestion rider reroute alert stalled speed 5 km/h", "expected_clauses": ["OPS-2.1"], "language": "en"}
+{"query_id": "RAG-056", "query": "unresponsive delivery partner unreachable phone stale ping 10 min", "expected_clauses": ["OPS-2.2"], "language": "en"}
+{"query_id": "RAG-057", "query": "long merchant kitchen wait 20 minutes past accepted_at", "expected_clauses": ["OPS-2.3"], "language": "en"}
+{"query_id": "RAG-058", "query": "mandatory escalation safety food poisoning legal threats abuse", "expected_clauses": ["ESC-1.2"], "language": "en"}
+{"query_id": "RAG-059", "query": "uncertain intent missing telemetry LLM fails validation fallback", "expected_clauses": ["ESC-1.3"], "language": "en"}
+{"query_id": "RAG-060", "query": "reply in English or Hinglish warm concise PII phone redaction", "expected_clauses": ["CX-COM-1.1"], "language": "en"}

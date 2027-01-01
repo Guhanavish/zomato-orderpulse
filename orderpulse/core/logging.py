@@ -1,16 +1,29 @@
-"""Structured JSON logging utility for OrderPulse modules."""
+"""Structured JSON logging with trace_id correlation (Section 6.1 & Day 16)."""
 
 from __future__ import annotations
 
 import json
 import logging
 import sys
+from contextvars import ContextVar
 from datetime import UTC, datetime
 from typing import Any
 
+TRACE_ID_CTX: ContextVar[str] = ContextVar("orderpulse_trace_id", default="")
+
+
+def set_trace_id(trace_id: str) -> None:
+    """Bind ``trace_id`` to the current async execution context."""
+    TRACE_ID_CTX.set(trace_id)
+
+
+def get_trace_id() -> str:
+    """Return the active ``trace_id`` bound to the current context."""
+    return TRACE_ID_CTX.get()
+
 
 class _JsonFormatter(logging.Formatter):
-    """Minimal JSON log formatter used when structlog is not configured."""
+    """Minimal JSON log formatter attaching active ``trace_id`` to every record."""
 
     def format(self, record: logging.LogRecord) -> str:
         """Serialize a log record into a single JSON line."""
@@ -20,21 +33,16 @@ class _JsonFormatter(logging.Formatter):
             "logger": record.name,
             "message": record.getMessage(),
         }
+        trace_id = TRACE_ID_CTX.get()
+        if trace_id:
+            payload["trace_id"] = trace_id
         if record.exc_info:
             payload["exception"] = self.formatException(record.exc_info)
         return json.dumps(payload, default=str)
 
 
 def get_logger(name: str, level: str = "INFO") -> logging.Logger:
-    """Create or retrieve a JSON-formatted structured logger.
-
-    Args:
-        name: Module or component logger name.
-        level: Logging level string such as ``INFO`` or ``DEBUG``.
-
-    Returns:
-        Configured ``logging.Logger`` emitting JSON lines to stdout.
-    """
+    """Create or retrieve a JSON-formatted structured logger."""
     logger = logging.getLogger(name)
     numeric = getattr(logging, level.upper(), logging.INFO)
     logger.setLevel(numeric)
